@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deliverable Review Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">D</span>
+            <div>
+                <h2>DeliverTrack</h2>
+                <p>Client Deliverable Review Tracker</p>
+            </div>
+        </div>
+
+        <nav>
+            <button class="nav-btn active" id="developerTab">
+                Developer
+            </button>
+            <button class="nav-btn" id="reviewerTab">
+                Reviewer
+            </button>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <div>
+                <p class="subtitle">WORKSPACE OVERVIEW</p>
+                <h1>Manage Your Deliverables</h1>
+                <p>Submit projects, track reviews and manage feedback.</p>
+            </div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <p>Total Submissions</p>
+                <h2 id="totalCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Pending</p>
+                <h2 id="pendingCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Approved</p>
+                <h2 id="approvedCount">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Changes Requested</p>
+                <h2 id="changesCount">0</h2>
+            </div>
+        </section>
+
+        <!-- Developer Section -->
+        <section id="developerSection" class="panel">
+            <div class="section-heading">
+                <div>
+                    <p class="subtitle">DEVELOPER WORKSPACE</p>
+                    <h2>Submit Your Deliverable</h2>
+                    <p>Share your GitHub repository for review.</p>
+                </div>
+            </div>
+
+            <form id="submissionForm">
+
+                <div class="form-group">
+                    <label for="projectTitle">Project Title</label>
+                    <input
+                        type="text"
+                        id="projectTitle"
+                        placeholder="Enter your project title"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="githubUrl">GitHub Repository URL</label>
+                    <input
+                        type="url"
+                        id="githubUrl"
+                        placeholder="https://github.com/username/repository"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="summary">Project Summary</label>
+                    <textarea
+                        id="summary"
+                        rows="4"
+                        placeholder="Describe your project briefly..."
+                        required
+                    ></textarea>
+                </div>
+
+                <button type="submit" class="primary-btn">
+                    Submit Deliverable
+                </button>
+
+                <p id="formMessage"></p>
+
+            </form>
+        </section>
+
+        <!-- Reviewer Section -->
+        <section id="reviewerSection" class="panel hidden">
+
+            <div class="section-heading">
+                <div>
+                    <p class="subtitle">REVIEWER WORKSPACE</p>
+                    <h2>Review Submissions</h2>
+                    <p>Check submissions and provide feedback.</p>
+                </div>
+            </div>
+
+            <div id="reviewList" class="submission-list"></div>
+
+        </section>
+
+        <!-- Submission History -->
+        <section class="panel">
+            <div class="section-heading">
+                <div>
+                    <p class="subtitle">PROJECT ACTIVITY</p>
+                    <h2>Submission History</h2>
+                </div>
+            </div>
+
+            <div id="submissionList" class="submission-list"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 DeliverTrack | Client Deliverable Review Tracker</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
