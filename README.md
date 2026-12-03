@@ -32,7 +32,7 @@ Developers can submit a project title, GitHub repository URL, and project summar
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/darshanajamage/Client-Deliverable-Review-Tracker.git
 cd Client-Deliverable-Review-Tracker
 ```
 
